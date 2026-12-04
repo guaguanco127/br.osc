@@ -1,6 +1,6 @@
 {
     "patcher": {
-"description" : "_br.osc.example.1.0 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/ -- Credits: anti-aliasing by PolyBLEP (Välimäki & Huovilainen, \"Antialiasing Oscillators in Subtractive Synthesis\", IEEE Signal Processing Magazine, 2007).",
+"description" : "_br.osc.example.1.1 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/ -- Credits: anti-aliasing by PolyBLEP (Välimäki & Huovilainen, \"Antialiasing Oscillators in Subtractive Synthesis\", IEEE Signal Processing Magazine, 2007).",
         "fileversion": 1,
         "appversion": {
             "major": 9,
@@ -19,7 +19,7 @@
         "showrootpatcherontab": 0,
         "showontab": 0,
         "boxes": [
-{"box": {"id": "obj-signature", "maxclass": "comment", "numinlets": 1, "numoutlets": 0, "patching_rect": [345.0, 10.0, 520.0, 80.0], "text": "_br.osc.example.1.0 -- Created by Brian Riordan, guaguanco127@gmail.com\nhttps://github.com/guaguanco127/\nCredits: anti-aliasing by PolyBLEP (Välimäki & Huovilainen, \"Antialiasing Oscillators in Subtractive Synthesis\", IEEE Signal Processing Magazine, 2007).", "linecount": 4}},
+{"box": {"id": "obj-signature", "maxclass": "comment", "numinlets": 1, "numoutlets": 0, "patching_rect": [345.0, 10.0, 520.0, 80.0], "text": "_br.osc.example.1.1 -- Created by Brian Riordan, guaguanco127@gmail.com\nhttps://github.com/guaguanco127/\nCredits: anti-aliasing by PolyBLEP (Välimäki & Huovilainen, \"Antialiasing Oscillators in Subtractive Synthesis\", IEEE Signal Processing Magazine, 2007).", "linecount": 4}},
 
             {
                 "box": {
@@ -35,7 +35,7 @@
                         300.0,
                         20.0
                     ],
-                    "text": "br.osc.1.0 help. Pages are on the tabs."
+                    "text": "br.osc.1.1 help. Pages are on the tabs."
                 }
             },
             {
@@ -97,7 +97,7 @@
                                         300.0,
                                         27.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -115,7 +115,7 @@
                                         303.0,
                                         141.0
                                     ],
-                                    "text": "br.osc.1.0 is an anti-aliasing oscillator with 8 shapes. It stays clean at audio rate (no harsh, out-of-tune overtones on high notes), and it works just as well as a slow LFO.\n\nIt does not take a frequency. Instead, feed a 0. - 1. ramp into the 1st inlet, such as a phasor~. The phasor~'s frequency sets the pitch. Because of this, several br.osc.1.0 can share one phasor~ and stay perfectly in time with each other."
+                                    "text": "br.osc.1.1 is an anti-aliasing oscillator with 8 shapes. It stays clean at audio rate (no harsh, out-of-tune overtones on high notes), and it works just as well as a slow LFO.\n\nIt does not take a frequency. Instead, feed a 0. - 1. ramp into the 1st inlet, such as a phasor~. The phasor~'s frequency sets the pitch. Because of this, several br.osc.1.1 can share one phasor~ and stay perfectly in time with each other."
                                 }
                             },
                             {
@@ -210,7 +210,7 @@
                                         260.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -303,7 +303,7 @@
                                         170.0,
                                         60.0
                                     ],
-                                    "text": "[$1 25] -> line~ glides each dial over 25 ms so it never clicks. br.osc.1.0 does no smoothing itself."
+                                    "text": "[$1 25] -> line~ glides each dial over 25 ms so it never clicks. br.osc.1.1 does no smoothing itself."
                                 }
                             },
                             {
@@ -459,7 +459,7 @@
                                         240.0,
                                         100.0
                                     ],
-                                    "text": "phasor~ is the clock, not the sound. br.osc.1.0 reads where the ramp is in its cycle, and measures the jump at each cycle start to anti-alias its output. Don't listen to phasor~ directly (it aliases). For a sawtooth, use Shape 2 (turn on Invert for an upward saw)."
+                                    "text": "phasor~ is the clock, not the sound. br.osc.1.1 reads where the ramp is in its cycle, and measures the jump at each cycle start to anti-alias its output. Don't listen to phasor~ directly (it aliases). For a sawtooth, use Shape 2 (turn on Invert for an upward saw)."
                                 }
                             }
                         ],
@@ -857,7 +857,7 @@
                                         260.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -950,7 +950,7 @@
                                         170.0,
                                         60.0
                                     ],
-                                    "text": "[$1 25] -> line~ glides each dial over 25 ms so it never clicks. br.osc.1.0 does no smoothing itself."
+                                    "text": "[$1 25] -> line~ glides each dial over 25 ms so it never clicks. br.osc.1.1 does no smoothing itself."
                                 }
                             },
                             {
@@ -1542,7 +1542,7 @@
                                         260.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -1710,7 +1710,7 @@
                                         110.0,
                                         87.0
                                     ],
-                                    "text": "[$1 25] -> line~ glides each dial over 25 ms so it never clicks. br.osc.1.0 does no smoothing itself."
+                                    "text": "[$1 25] -> line~ glides each dial over 25 ms so it never clicks. br.osc.1.1 does no smoothing itself."
                                 }
                             },
                             {
@@ -2106,7 +2106,7 @@
                                         304.0,
                                         221.0
                                     ],
-                                    "text": "4th inlet: Phase, 0. - 1. Shifts where the wave starts in its cycle. Useful for offsetting two br.osc.1.0 that share one phasor~.\n\n5th inlet: Sync, 1. or higher (default 1). Restarts the wave this many times per cycle of the phasor~ (hard sync). The pitch stays the same, but the tone changes: whole numbers sound like harmonics, values in between give the classic sync sound. The restart is anti-aliased too, so it stays clean on high notes. Sweep it slowly to hear it.\n\n6th inlet: Invert, 0 or 1. Flips the wave upside down, for example turning the downward saw into an upward saw. In-between values blend toward silence at 0.5, so switch it quickly or use it as 0/1."
+                                    "text": "4th inlet: Phase, 0. - 1. Shifts where the wave starts in its cycle. Useful for offsetting two br.osc.1.1 that share one phasor~.\n\n5th inlet: Sync, 1. or higher (default 1). Restarts the wave this many times per cycle of the phasor~ (hard sync). The pitch stays the same, but the tone changes: whole numbers sound like harmonics, values in between give the classic sync sound. The restart is anti-aliased too, so it stays clean on high notes. Sweep it slowly to hear it.\n\n6th inlet: Invert, 0 or 1. Flips the wave upside down, for example turning the downward saw into an upward saw. In-between values blend toward silence at 0.5, so switch it quickly or use it as 0/1."
                                 }
                             },
                             {
@@ -2124,7 +2124,7 @@
                                         300.0,
                                         100.0
                                     ],
-                                    "text": "Here two br.osc.1.0 share one phasor~. Left speaker and top scope: osc A, untouched. Right speaker and bottom scope: osc B, with Phase, Sync and Invert.\n\nTry it: at 1 Hz, turn Phase and watch osc B slide against osc A. Then turn on audio, play a note on the saw (Shape 2) and sweep Sync."
+                                    "text": "Here two br.osc.1.1 share one phasor~. Left speaker and top scope: osc A, untouched. Right speaker and bottom scope: osc B, with Phase, Sync and Invert.\n\nTry it: at 1 Hz, turn Phase and watch osc B slide against osc A. Then turn on audio, play a note on the saw (Shape 2) and sweep Sync."
                                 }
                             },
                             {
@@ -2260,7 +2260,7 @@
                                         80.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -2297,7 +2297,7 @@
                                         220.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -3192,7 +3192,7 @@
                                         304.0,
                                         208.0
                                     ],
-                                    "text": "One br.osc.1.0 (the modulator) changes the frequency of another (the carrier). The modulator's output (-1 to 1) times Depth is added to the carrier frequency, so the carrier speeds up and slows down as the modulator moves. Depth is the modulator's amplitude. Because it is added to a frequency, it works in Hz.\n\nEverything here runs at LFO speed (up to 10 Hz) so you can watch it. There is no sound on this tab. The next tabs use the same idea at audio rate.\n\nWhen Depth is larger than the carrier frequency, the carrier's frequency dips below 0 Hz and its ramp runs backwards. br.osc.1.0 handles this: every shape stays clean with the ramp running in either direction."
+                                    "text": "One br.osc.1.1 (the modulator) changes the frequency of another (the carrier). The modulator's output (-1 to 1) times Depth is added to the carrier frequency, so the carrier speeds up and slows down as the modulator moves. Depth is the modulator's amplitude. Because it is added to a frequency, it works in Hz.\n\nEverything here runs at LFO speed (up to 10 Hz) so you can watch it. There is no sound on this tab. The next tabs use the same idea at audio rate.\n\nWhen Depth is larger than the carrier frequency, the carrier's frequency dips below 0 Hz and its ramp runs backwards. br.osc.1.1 handles this: every shape stays clean with the ramp running in either direction."
                                 }
                             },
                             {
@@ -3968,7 +3968,7 @@
                                         240.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -4065,7 +4065,7 @@
                                         240.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -4122,7 +4122,7 @@
                                         87.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -4910,7 +4910,7 @@
                                         301.0,
                                         208.0
                                     ],
-                                    "text": "Vibrato and FM (frequency modulation) are the same patch at different speeds.\n\nWhen the modulator is slow (below about 20 Hz) you hear the pitch wobble: that is vibrato. When it is fast (audio rate) the wobble is too fast to hear as movement. Instead you hear new overtones (sidebands) and a new tone color: that is FM.\n\nDepth is how far the pitch swings above and below the carrier frequency, in Hz. When Depth is larger than the carrier frequency, the carrier's frequency dips below 0 Hz and its ramp runs backwards. br.osc.1.0 handles this: every shape stays clean with the ramp running in either direction."
+                                    "text": "Vibrato and FM (frequency modulation) are the same patch at different speeds.\n\nWhen the modulator is slow (below about 20 Hz) you hear the pitch wobble: that is vibrato. When it is fast (audio rate) the wobble is too fast to hear as movement. Instead you hear new overtones (sidebands) and a new tone color: that is FM.\n\nDepth is how far the pitch swings above and below the carrier frequency, in Hz. When Depth is larger than the carrier frequency, the carrier's frequency dips below 0 Hz and its ramp runs backwards. br.osc.1.1 handles this: every shape stays clean with the ramp running in either direction."
                                 }
                             },
                             {
@@ -5348,7 +5348,7 @@
                                         200.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -5445,7 +5445,7 @@
                                         200.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -5990,7 +5990,7 @@
                                         302.0,
                                         221.0
                                     ],
-                                    "text": "Harmonicity is the modulator frequency divided by the carrier frequency. Here the modulator follows the carrier (modulator freq = carrier freq x Harmonicity), so the tone color stays the same on every note.\n\nWhole numbers (1, 2, 3...) put the new overtones on the carrier's harmonic series, so the sound is tuned, like brass or a reed. Other values (like 1.41) put them in between, so it sounds like a bell or metal.\n\nIndex sets the brightness: Depth = Index x modulator freq, so a higher Index means more overtones. When Depth is larger than the carrier frequency, the carrier's frequency dips below 0 Hz and its ramp runs backwards. br.osc.1.0 handles this: every shape stays clean with the ramp running in either direction."
+                                    "text": "Harmonicity is the modulator frequency divided by the carrier frequency. Here the modulator follows the carrier (modulator freq = carrier freq x Harmonicity), so the tone color stays the same on every note.\n\nWhole numbers (1, 2, 3...) put the new overtones on the carrier's harmonic series, so the sound is tuned, like brass or a reed. Other values (like 1.41) put them in between, so it sounds like a bell or metal.\n\nIndex sets the brightness: Depth = Index x modulator freq, so a higher Index means more overtones. When Depth is larger than the carrier frequency, the carrier's frequency dips below 0 Hz and its ramp runs backwards. br.osc.1.1 handles this: every shape stays clean with the ramp running in either direction."
                                 }
                             },
                             {
@@ -6463,7 +6463,7 @@
                                         200.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -6597,7 +6597,7 @@
                                         200.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -7197,7 +7197,7 @@
                                         300.0,
                                         167.0
                                     ],
-                                    "text": "Every inlet of br.osc.1.0 that takes a float also takes a signal, so another br.osc.1.0 (as an LFO) can move it.\n\nHere an LFO moves the carrier's Shape. scale~ -1. 1. 0. 3. turns the LFO's -1 to 1 into 0 to 3, so the shape sweeps sine > triangle > saw > square and back, staying on the four classic shapes.\n\nThe LFO's own shape decides how it moves: a sine glides back and forth, a saw sweeps one way and jumps back, sample & hold (5) jumps to random shapes."
+                                    "text": "Every inlet of br.osc.1.1 that takes a float also takes a signal, so another br.osc.1.1 (as an LFO) can move it.\n\nHere an LFO moves the carrier's Shape. scale~ -1. 1. 0. 3. turns the LFO's -1 to 1 into 0 to 3, so the shape sweeps sine > triangle > saw > square and back, staying on the four classic shapes.\n\nThe LFO's own shape decides how it moves: a sine glides back and forth, a saw sweeps one way and jumps back, sample & hold (5) jumps to random shapes."
                                 }
                             },
                             {
@@ -7233,7 +7233,7 @@
                                         300.0,
                                         167.0
                                     ],
-                                    "text": "The same idea works on the other inlets. Change the scale~ range to fit each one:\n- Skew (3rd inlet): scale~ -1. 1. 0.1 0.9. On the square (Shape 3) this is pulse-width modulation (PWM), a classic chorus-like sound.\n- Sync (5th inlet): scale~ -1. 1. 1. 4. sweeps the sync.\n- Phase (4th inlet): scale~ -1. 1. 0. 1. with a slow LFO slides the wave against another br.osc.1.0 on the same phasor~.\n- Invert (6th inlet): scale~ -1. 1. 0. 1. multiplies the wave by the LFO: tremolo at slow rates, ring modulation at audio rate."
+                                    "text": "The same idea works on the other inlets. Change the scale~ range to fit each one:\n- Skew (3rd inlet): scale~ -1. 1. 0.1 0.9. On the square (Shape 3) this is pulse-width modulation (PWM), a classic chorus-like sound.\n- Sync (5th inlet): scale~ -1. 1. 1. 4. sweeps the sync.\n- Phase (4th inlet): scale~ -1. 1. 0. 1. with a slow LFO slides the wave against another br.osc.1.1 on the same phasor~.\n- Invert (6th inlet): scale~ -1. 1. 0. 1. multiplies the wave by the LFO: tremolo at slow rates, ring modulation at audio rate."
                                 }
                             },
                             {
@@ -7443,7 +7443,7 @@
                                         200.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {
@@ -7594,7 +7594,7 @@
                                         260.0,
                                         22.0
                                     ],
-                                    "text": "br.osc.1.0"
+                                    "text": "br.osc.1.1"
                                 }
                             },
                             {

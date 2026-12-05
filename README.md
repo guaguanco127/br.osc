@@ -12,20 +12,22 @@ brianriordanmusic [at] gmail [dot] com
 Repository for br.osc.1.1, with all related files, can be found here: [https://github.com/guaguanco127/br.osc](https://github.com/guaguanco127/br.osc)  
 Additional programs can be found here: [https://github.com/guaguanco127/br.max](https://github.com/guaguanco127/br.max)
 
-These files were created with Max 9. 
+These files were created with Max 9, or RNBO. 
 
 ## Links
 
 [What's new in 1.1](#New11)  
 [About](#About)   
 [Max/MSP Abstraction](https://github.com/guaguanco127/br.osc/tree/main/MaxMSP%20Abstraction) To use as an abstraction within Max/MSP   
+[Max/MSP RNBO for External or VST](https://github.com/guaguanco127/br.osc/tree/main/RNBO%20Patchers%20for%20External%20or%20VST) To build your own Max external or VST/AU plugin, or to reuse the code in your own RNBO patches (needs RNBO)  
 
-This is a Max/MSP-only release (no Max for Live device).
+You can use it as an abstraction within Max/MSP. With RNBO you can also build your own Max external or plugin from the included RNBO patch.
 
 ## <a name="New11"></a>What's new in 1.1
 
 - **Cleaner high notes:** from about 2 kHz up, the saw and the square use a wider anti-aliasing correction, faded in by pitch. In tests this cut the out-of-tune overtones on high notes by about 8 - 10 dB. Below that, the sound is exactly the same as 1.0. The fade follows the sample rate.
 - **Hard sync fix:** some Sync settings that cut the last cycle very short (for example 1.15, 2.3 or 3.3 on high notes) are now anti-aliased properly.
+- New RNBO patch, to build your own Max external or VST/AU plugin.
 - Inlets, outlet and the other shapes are unchanged.
 
 ## <a name="About"></a>About

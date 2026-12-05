@@ -28,6 +28,7 @@ These files were created with Max 9.
 
 - **Cleaner high notes:** from about 2 kHz up, the saw and the square use a wider anti-aliasing correction, faded in by pitch. In tests this cut the out-of-tune overtones on high notes by about 8 - 10 dB. Below that, the sound is exactly the same as 1.0. The fade follows the sample rate.
 - **Hard sync fix:** some Sync settings that cut the last cycle very short (for example 1.15, 2.3 or 3.3 on high notes) are now anti-aliased properly.
+- New RNBO patch, to build your own Max external or VST/AU plugin.
 - Inlets, outlet and the other shapes are unchanged.
 
 ## <a name="About"></a>About

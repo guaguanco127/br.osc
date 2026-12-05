@@ -76,9 +76,9 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 ## <a name="Install"></a>How To Install 
 
-1. Make sure you have Max 9 installed in your computer. And, make sure you are using a Max patch that is inside of a folder.  
+1. Make sure you have Max 9 installed on your computer, and that your Max patch is saved inside a folder.  
 
-2. Copy and paste br.osc.1.1.maxpat inside of the same folder as the Max patch you are using.
+2. Copy br.osc.1.1.maxpat into the same folder as the Max patch you are using.
 
 3. Create an object called br.osc.1.1 (for example: [br.osc.1.1], do not include brackets). It has no controls of its own, so no bpatcher is needed.
 
